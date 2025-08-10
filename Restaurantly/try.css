@@ -1,0 +1,22 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color:antiquewhite;
+    font-size: 20px;
+    /* gap: 30px; */
+}
+.form{
+    border: solid 2px rgb(29, 218, 155);
+    text-align: center;
+    margin: 20px;
+
+}
+.form h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.form input{
+    background-color: transparent;
+    border-radius: 20px;
+    height: 20px;
+    margin-top: 20px;
+    justify-content: space-between;
+}

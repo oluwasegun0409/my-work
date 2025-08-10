@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="people">
+
+    </ul>
+    <script>
+        /*for(i = 0; i <= 10; i++){
+            console.log(i);
+        }
+    
+     var people = ["ade", "fola", "idris", "abdullah"]
+     for(var i = 0; i < people.length; i++){
+          console.log(people[i])
+     }
+          */
+         var people = [
+            {
+                name:'abdullah',
+                age: 25
+            },
+            {
+                name:'idris',
+                age: 18
+            },
+            {
+                name:'abdulrazaq',
+                age: 17
+            },
+            {
+                name:'sulaiman',
+                age: 20
+            }
+         ];
+         var output = '';
+         for(var i = 0;i < people.length; i++){
+           document.getElementById('people').innerHTML += '<li> '+people[i].name+' - '+people[i].age+' </li>'
+         }
+    </script>
+</body>
+</html>
